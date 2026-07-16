@@ -10,8 +10,8 @@
     </linearGradient>
   </defs>
   <!-- neck -->
-  <path d="M446 560 L446 740 C 446 762 468 774 500 774 C 532 774 554 762 554 740 L554 560 Z" style="fill:var(--skin,#F5B598)"/>
-  <path d="M446 560 L446 670 L554 670 L554 560 Z" fill="url(#torso01-neckshade)"/>
+  <path d="M434 560 L434 740 C 434 764 462 776 500 776 C 538 776 566 764 566 740 L566 560 Z" style="fill:var(--skin,#F5B598)"/>
+  <path d="M434 560 L434 670 L566 670 L566 560 Z" fill="url(#torso01-neckshade)"/>
   <!-- shoulders / tee -->
   <path d="M500 742 C 386 742 316 792 293 878 C 285 910 281 952 280 1000 L720 1000 C 719 952 715 910 707 878 C 684 792 614 742 500 742 Z" fill="url(#torso01-tee)"/>
   <!-- collar -->
@@ -46,7 +46,6 @@
   <!-- chin shade -->
   <ellipse cx="500" cy="656" rx="64" ry="18" style="fill:var(--skin-dark,#E39473)" opacity="0.3"/>
 </g><g data-slot="eyes">
-<g data-scaled="1.12" transform="translate(-60.00 -56.40) scale(1.12)">
   <defs>
     <linearGradient id="es03-sclera" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#C9C7E6"/>
@@ -59,7 +58,7 @@
     <clipPath id="es03-clip"><path d="M318 464 C 334 430 444 426 464 468 C 450 500 340 504 318 464 Z"/></clipPath>
     <clipPath id="es03-irisclip"><circle cx="394" cy="470" r="42"/></clipPath>
   </defs>
-  <g id="es03-L">
+  <g id="es03-L" transform="translate(85.80 79.84) scale(0.78)">
     <!-- soft upper-lid band (subtler for monolid) -->
     <path d="M310 458 C 326 414 360 394 396 394 C 434 394 462 414 472 456 C 456 424 428 408 394 408 C 356 408 326 428 310 458 Z" style="fill:var(--blush,#EE8E72)" opacity="0.5"/>
     <path d="M318 464 C 334 430 444 426 464 468 C 450 500 340 504 318 464 Z" fill="url(#es03-sclera)"/>
@@ -80,16 +79,13 @@
     <path d="M358 516 C 378 524 410 524 428 517" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
   </g>
   <use href="#es03-L" transform="matrix(-1,0,0,1,1000,0)"/>
-</g>
 </g><g data-slot="brows">
-<g data-scaled="1.12" transform="translate(-60.00 -48.00) scale(1.12)">
-  <g id="br02-L">
+  <g id="br02-L" transform="translate(57.90 38.50) scale(0.85)">
     <path d="M316 400 C 318 382 338 374 368 374 C 412 374 446 382 454 392 C 458 402 448 412 424 409 C 384 404 342 409 328 411 C 318 410 314 406 316 400 Z" style="fill:var(--brow,#46203C)"/>
   </g>
   <use href="#br02-L" transform="matrix(-1,0,0,1,1000,0)"/>
-</g>
 </g><g data-slot="nose">
-<g data-scaled="1.15" transform="translate(-75.00 -81.75) scale(1.15)">
+<g data-scaled="0.88" transform="translate(60.00 40.40) scale(0.88)">
   <!-- narrow bridge nose · compact, raised -->
   <path d="M497 490 C 494 510 493 524 491 536" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
   <path d="M482 542 C 482 560 518 560 518 542 C 517 532 508 524 500 524 C 492 524 483 532 482 542 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
@@ -101,7 +97,7 @@
   <path d="M517 546 C 521 551 520 555 515 558" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
 </g>
 </g><g data-slot="mouth">
-<g data-scaled="1.18" transform="translate(-90.00 -108.84) scale(1.18)">
+<g data-scaled="1.25" transform="translate(-125.00 -188.00) scale(1.25)">
   <path d="M454 630 C 476 654 524 654 546 630 C 540 664 460 664 454 630 Z" style="fill:var(--lip,#D2604F)" opacity="0.9"/>
   <path d="M450 626 C 474 650 526 650 550 626" fill="none" style="stroke:var(--lip-dark,#9E3A34)" stroke-width="7" stroke-linecap="round"/>
   <ellipse cx="500" cy="647" rx="19" ry="6" fill="#FFFFFF" opacity="0.3"/>

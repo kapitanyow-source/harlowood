@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-<g data-scaled="1.18" transform="translate(-90.00 -108.84) scale(1.18)">
+<g data-scaled="1.25" transform="translate(-125.00 -188.00) scale(1.25)">
   <path d="M452 626 C 470 612 486 614 500 622 C 514 614 530 612 548 626 C 534 638 466 638 452 626 Z" style="fill:var(--lip-dark,#9E3A34)"/>
   <path d="M454 630 C 464 656 536 656 546 630 C 530 642 470 642 454 630 Z" style="fill:var(--lip,#D2604F)"/>
   <ellipse cx="500" cy="640" rx="32" ry="10" style="fill:var(--lip,#D2604F)"/>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-<g data-scaled="1.18" transform="translate(-90.00 -108.84) scale(1.18)">
+<g data-scaled="1.25" transform="translate(-125.00 -188.00) scale(1.25)">
   <!-- full lips with defined cupid's bow · raised -->
   <path d="M448 626 C 464 610 481 608 493 617 C 496 613 504 613 507 617 C 519 608 536 610 552 626 C 536 640 464 640 448 626 Z" style="fill:var(--lip-dark,#9E3A34)"/>
   <path d="M450 630 C 462 660 538 660 550 630 C 532 644 468 644 450 630 Z" style="fill:var(--lip,#D2604F)"/>

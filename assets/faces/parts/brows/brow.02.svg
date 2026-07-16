@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-<g data-scaled="1.12" transform="translate(-60.00 -48.00) scale(1.12)">
-  <g id="br02-L">
+  <g id="br02-L" transform="translate(57.90 38.50) scale(0.85)">
     <path d="M316 400 C 318 382 338 374 368 374 C 412 374 446 382 454 392 C 458 402 448 412 424 409 C 384 404 342 409 328 411 C 318 410 314 406 316 400 Z" style="fill:var(--brow,#46203C)"/>
   </g>
   <use href="#br02-L" transform="matrix(-1,0,0,1,1000,0)"/>
-</g>
 </svg>

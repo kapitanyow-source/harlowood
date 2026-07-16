@@ -15,8 +15,8 @@
     </linearGradient>
   </defs>
   <!-- neck -->
-  <path d="M446 560 L446 740 C 446 762 468 774 500 774 C 532 774 554 762 554 740 L554 560 Z" style="fill:var(--skin,#F5B598)"/>
-  <path d="M446 560 L446 670 L554 670 L554 560 Z" fill="url(#torso01-neckshade)"/>
+  <path d="M434 560 L434 740 C 434 764 462 776 500 776 C 538 776 566 764 566 740 L566 560 Z" style="fill:var(--skin,#F5B598)"/>
+  <path d="M434 560 L434 670 L566 670 L566 560 Z" fill="url(#torso01-neckshade)"/>
   <!-- shoulders / tee -->
   <path d="M500 742 C 386 742 316 792 293 878 C 285 910 281 952 280 1000 L720 1000 C 719 952 715 910 707 878 C 684 792 614 742 500 742 Z" fill="url(#torso01-tee)"/>
   <!-- collar -->
@@ -51,7 +51,6 @@
   <!-- chin shade -->
   <ellipse cx="500" cy="658" rx="52" ry="18" style="fill:var(--skin-dark,#E39473)" opacity="0.3"/>
 </g><g data-slot="eyes">
-<g data-scaled="1.12" transform="translate(-60.00 -56.40) scale(1.12)">
   <defs>
     <linearGradient id="es02-sclera" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#C9C7E6"/>
@@ -64,7 +63,7 @@
     <clipPath id="es02-clip"><path d="M314 470 C 338 424 448 426 464 472 C 444 512 338 510 314 470 Z"/></clipPath>
     <clipPath id="es02-irisclip"><circle cx="392" cy="474" r="44"/></clipPath>
   </defs>
-  <g id="es02-L">
+  <g id="es02-L" transform="translate(85.80 79.84) scale(0.78)">
     <!-- rosy upper-lid band -->
     <path d="M306 464 C 322 414 356 390 394 390 C 434 390 464 414 474 462 C 458 424 430 406 392 406 C 352 406 322 428 306 464 Z" style="fill:var(--blush,#EE8E72)" opacity="0.65"/>
     <path d="M314 470 C 338 424 448 426 464 472 C 444 512 338 510 314 470 Z" fill="url(#es02-sclera)"/>
@@ -86,17 +85,14 @@
     <path d="M356 522 C 378 530 410 530 428 523" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
   </g>
   <use href="#es02-L" transform="matrix(-1,0,0,1,1000,0)"/>
-</g>
 </g><g data-slot="brows">
-<g data-scaled="1.12" transform="translate(-60.00 -48.00) scale(1.12)">
-  <g id="br05-L">
+  <g id="br05-L" transform="translate(57.90 38.50) scale(0.85)">
     <path d="M316 404 C 340 364 410 356 454 382" fill="none" style="stroke:var(--brow,#46203C)" stroke-width="8" stroke-linecap="round"/>
     <path d="M322 398 C 317 403 313 409 311 416" fill="none" style="stroke:var(--brow,#46203C)" stroke-width="6" stroke-linecap="round"/>
   </g>
   <use href="#br05-L" transform="matrix(-1,0,0,1,1000,0)"/>
-</g>
 </g><g data-slot="nose">
-<g data-scaled="1.15" transform="translate(-75.00 -81.75) scale(1.15)">
+<g data-scaled="0.88" transform="translate(60.00 40.40) scale(0.88)">
   <!-- wide soft nose · compact, raised -->
   <path d="M458 546 C 454 570 546 570 542 546 C 540 530 524 516 500 516 C 476 516 460 530 458 546 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
   <circle cx="466" cy="552" r="13" style="fill:var(--skin-dark,#E39473)" opacity="0.4"/>
@@ -109,7 +105,7 @@
   <path d="M532 556 C 538 562 537 567 530 570" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
 </g>
 </g><g data-slot="mouth">
-<g data-scaled="1.18" transform="translate(-90.00 -108.84) scale(1.18)">
+<g data-scaled="1.25" transform="translate(-125.00 -188.00) scale(1.25)">
   <!-- full lips with defined cupid's bow · raised -->
   <path d="M448 626 C 464 610 481 608 493 617 C 496 613 504 613 507 617 C 519 608 536 610 552 626 C 536 640 464 640 448 626 Z" style="fill:var(--lip-dark,#9E3A34)"/>
   <path d="M450 630 C 462 660 538 660 550 630 C 532 644 468 644 450 630 Z" style="fill:var(--lip,#D2604F)"/>
@@ -119,12 +115,12 @@
 </g>
 </g><g data-slot="hair">
   <!-- bob · front: cap + full straight fringe -->
-  <path d="M278 470 C 258 280 336 126 500 124 C 664 126 742 280 722 470 C 714 424 706 386 694 356 C 646 370 566 376 500 374 C 434 376 354 370 306 356 C 294 386 286 424 278 470 Z" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M278 470 C 258 280 316 126 500 124 C 664 126 742 280 722 470 C 714 424 706 366 694 336 C 646 350 566 356 500 354 C 434 356 334 350 306 336 C 294 366 286 424 278 470 Z" style="fill:var(--hair,#6E3A56)"/>
   <!-- under-fringe shadow with soft scallop dips -->
-  <path d="M306 356 C 354 370 434 376 500 374 C 566 376 646 370 694 356 C 660 376 600 386 552 382 C 534 390 466 390 448 382 C 400 386 340 376 306 356 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.45"/>
+  <path d="M306 336 C 334 350 434 356 500 354 C 566 356 646 350 694 336 C 660 356 600 366 552 362 C 534 370 466 370 448 362 C 380 366 320 356 306 336 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.45"/>
   <!-- fringe strand accents -->
-  <path d="M400 360 C 408 346 420 338 436 336 C 424 348 416 358 412 370 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
-  <path d="M576 362 C 582 346 592 336 606 332 C 596 344 588 356 586 370 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M380 340 C 408 326 420 318 436 316 C 424 328 416 338 412 350 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M576 342 C 582 326 592 316 606 312 C 596 324 588 336 586 350 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
   <!-- sheen -->
-  <path d="M338 244 C 390 194 462 172 536 178 C 462 186 398 212 350 260 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.55"/>
+  <path d="M318 244 C 370 194 462 172 536 178 C 462 186 378 212 330 260 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.55"/>
 </g></svg>

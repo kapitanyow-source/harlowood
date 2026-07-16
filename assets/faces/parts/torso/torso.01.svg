@@ -10,8 +10,8 @@
     </linearGradient>
   </defs>
   <!-- neck -->
-  <path d="M446 560 L446 740 C 446 762 468 774 500 774 C 532 774 554 762 554 740 L554 560 Z" style="fill:var(--skin,#F5B598)"/>
-  <path d="M446 560 L446 670 L554 670 L554 560 Z" fill="url(#torso01-neckshade)"/>
+  <path d="M434 560 L434 740 C 434 764 462 776 500 776 C 538 776 566 764 566 740 L566 560 Z" style="fill:var(--skin,#F5B598)"/>
+  <path d="M434 560 L434 670 L566 670 L566 560 Z" fill="url(#torso01-neckshade)"/>
   <!-- shoulders / tee -->
   <path d="M500 742 C 386 742 316 792 293 878 C 285 910 281 952 280 1000 L720 1000 C 719 952 715 910 707 878 C 684 792 614 742 500 742 Z" fill="url(#torso01-tee)"/>
   <!-- collar -->

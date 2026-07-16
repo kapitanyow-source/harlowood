@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-<g data-scaled="1.12" transform="translate(-60.00 -56.40) scale(1.12)">
   <defs>
     <linearGradient id="es02-sclera" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#C9C7E6"/>
@@ -12,7 +11,7 @@
     <clipPath id="es02-clip"><path d="M314 470 C 338 424 448 426 464 472 C 444 512 338 510 314 470 Z"/></clipPath>
     <clipPath id="es02-irisclip"><circle cx="392" cy="474" r="44"/></clipPath>
   </defs>
-  <g id="es02-L">
+  <g id="es02-L" transform="translate(85.80 79.84) scale(0.78)">
     <!-- rosy upper-lid band -->
     <path d="M306 464 C 322 414 356 390 394 390 C 434 390 464 414 474 462 C 458 424 430 406 392 406 C 352 406 322 428 306 464 Z" style="fill:var(--blush,#EE8E72)" opacity="0.65"/>
     <path d="M314 470 C 338 424 448 426 464 472 C 444 512 338 510 314 470 Z" fill="url(#es02-sclera)"/>
@@ -34,5 +33,4 @@
     <path d="M356 522 C 378 530 410 530 428 523" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
   </g>
   <use href="#es02-L" transform="matrix(-1,0,0,1,1000,0)"/>
-</g>
 </svg>

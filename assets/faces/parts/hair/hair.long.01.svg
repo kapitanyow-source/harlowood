@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
   <!-- long hair · front: full fringe + face-framing side panels -->
-  <path d="M278 580 C 256 320 328 124 500 122 C 672 124 744 320 722 580 L 696 580 C 704 470 702 404 688 358 C 640 372 560 378 500 376 C 440 378 360 372 312 358 C 298 404 296 470 304 580 Z" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M278 580 C 256 320 328 124 500 122 C 672 124 744 320 722 580 L 696 580 C 704 470 702 404 688 338 C 640 352 560 358 500 356 C 440 358 340 352 312 338 C 298 404 296 470 304 580 Z" style="fill:var(--hair,#6E3A56)"/>
   <!-- under-fringe shadow -->
-  <path d="M312 358 C 360 372 440 378 500 376 C 560 378 640 372 688 358 C 640 380 560 388 500 386 C 440 388 360 380 312 358 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.45"/>
+  <path d="M312 338 C 340 352 440 358 500 356 C 560 358 640 352 688 338 C 640 360 560 368 500 366 C 440 368 340 360 312 338 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.45"/>
   <!-- fringe strand accents -->
-  <path d="M420 360 C 428 346 440 338 456 336 C 444 348 436 358 432 370 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
-  <path d="M560 364 C 566 348 576 338 590 334 C 580 346 572 358 570 372 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M420 340 C 428 326 440 318 456 316 C 444 328 436 338 432 350 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M560 344 C 566 328 576 318 590 314 C 580 326 572 338 570 352 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
   <!-- sheen -->
-  <path d="M336 250 C 388 196 458 172 530 176 C 458 186 396 214 348 264 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.55"/>
+  <path d="M316 250 C 368 196 458 172 530 176 C 458 186 376 214 328 264 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.55"/>
   <path d="M584 180 C 640 196 684 232 706 282 C 674 240 630 210 584 196 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.4"/>
 </svg>
