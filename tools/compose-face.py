@@ -54,13 +54,19 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--out", required=True)
     for slot in manifest["zOrder"]:
-        p.add_argument(f"--{slot}", default=manifest["slots"][slot]["parts"][0])
+        if slot in manifest["slots"]:
+            p.add_argument(f"--{slot}", default=manifest["slots"][slot]["parts"][0])
     p.add_argument("--skin", default="#F5B598"); p.add_argument("--haircolor", default="#6E3A56")
     p.add_argument("--iris", default="#7A5CC4"); p.add_argument("--tee", default="#5B79B8")
     p.add_argument("--bg", default="#E9E9F2")
     a = p.parse_args()
 
-    body = "".join(f'<g data-slot="{s}">{inner(s, getattr(a, s))}</g>' for s in manifest["zOrder"])
+    def slot_inner(s):
+        if s == "hairBack":
+            back = manifest["slots"]["hair"].get("back", {}).get(a.hair)
+            return f'<g data-slot="hairBack">{inner("hair", back)}</g>' if back else ""
+        return f'<g data-slot="{s}">{inner(s, getattr(a, s))}</g>'
+    body = "".join(slot_inner(s) for s in manifest["zOrder"])
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
            f'viewBox="0 0 1000 1000"><style>{tint_css(a.skin, a.haircolor, a.iris, a.tee)}</style>'
            f'<rect width="1000" height="1000" fill="{a.bg}"/>{body}</svg>')

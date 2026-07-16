@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- bob · back mass to the jawline -->
+  <path d="M500 150 C 330 150 262 270 264 420 C 264 540 282 640 322 700 C 352 738 380 750 400 748 C 380 700 370 640 368 580 L 632 580 C 630 640 620 700 600 748 C 620 750 648 738 678 700 C 718 640 736 540 736 420 C 738 270 670 150 500 150 Z" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M320 660 C 300 600 292 520 294 440 C 282 520 288 610 310 680 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.4"/>
+  <path d="M680 660 C 700 600 708 520 706 440 C 718 520 712 610 690 680 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.4"/>
+</svg>

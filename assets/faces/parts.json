@@ -1,7 +1,7 @@
 {
   "canvas": 1000,
   "age": "child",
-  "zOrder": ["torso", "jaw", "eyes", "brows", "nose", "mouth", "hair"],
+  "zOrder": ["hairBack", "torso", "jaw", "eyes", "brows", "nose", "mouth", "hair"],
   "slots": {
     "torso": {
       "genomeSlot": null,
@@ -17,14 +17,14 @@
     "eyes": {
       "genomeSlot": "eyeShape",
       "tint": "iris",
-      "parts": ["eyeshape.01", "eyeshape.02", "eyeshape.03"],
-      "labels": { "eyeshape.01": "Round", "eyeshape.02": "Almond", "eyeshape.03": "Monolid" }
+      "parts": ["eyeshape.01", "eyeshape.02", "eyeshape.03", "eyeshape.04"],
+      "labels": { "eyeshape.01": "Round", "eyeshape.02": "Almond", "eyeshape.03": "Monolid", "eyeshape.04": "Round · lashed" }
     },
     "brows": {
       "genomeSlot": "brows",
       "tint": "hair",
-      "parts": ["brow.01", "brow.02", "brow.03", "brow.04"],
-      "labels": { "brow.01": "Soft arc", "brow.02": "Thick straight", "brow.03": "Bold angled", "brow.04": "Thin arch" }
+      "parts": ["brow.01", "brow.02", "brow.03", "brow.04", "brow.05"],
+      "labels": { "brow.01": "Soft arc", "brow.02": "Thick straight", "brow.03": "Bold angled", "brow.04": "Thin arch", "brow.05": "High arch · fine" }
     },
     "nose": {
       "genomeSlot": "nose",
@@ -35,15 +35,16 @@
     "mouth": {
       "genomeSlot": "mouth",
       "tint": "lip",
-      "parts": ["mouth.01", "mouth.02", "mouth.03"],
-      "labels": { "mouth.01": "Soft smile", "mouth.02": "Open smile", "mouth.03": "Full lips" }
+      "parts": ["mouth.01", "mouth.02", "mouth.03", "mouth.04"],
+      "labels": { "mouth.01": "Soft smile", "mouth.02": "Open smile", "mouth.03": "Full lips", "mouth.04": "Full lips · cupid" }
     },
     "hair": {
       "genomeSlot": "hairStyleFamily",
       "tint": "hair",
-      "parts": ["hair.straight.01", "hair.wavy.01", "hair.coily.01", "hair.braids.01"],
-      "labels": { "hair.straight.01": "Straight · side-swept", "hair.wavy.01": "Wavy · quiff", "hair.coily.01": "Coily · rounded", "hair.braids.01": "Braids · cornrows" },
-      "families": { "hair.straight.01": "hairfam.straight", "hair.wavy.01": "hairfam.wavy", "hair.coily.01": "hairfam.coily", "hair.braids.01": "hairfam.coily" }
+      "parts": ["hair.straight.01", "hair.wavy.01", "hair.coily.01", "hair.braids.01", "hair.long.01", "hair.bob.01"],
+      "labels": { "hair.straight.01": "Straight · side-swept", "hair.wavy.01": "Wavy · quiff", "hair.coily.01": "Coily · rounded", "hair.braids.01": "Braids · cornrows", "hair.long.01": "Straight · long, curtain part", "hair.bob.01": "Straight · bob + fringe" },
+      "families": { "hair.straight.01": "hairfam.straight", "hair.wavy.01": "hairfam.wavy", "hair.coily.01": "hairfam.coily", "hair.braids.01": "hairfam.coily", "hair.long.01": "hairfam.straight", "hair.bob.01": "hairfam.straight" },
+      "back": { "hair.long.01": "hair.long.01.back", "hair.bob.01": "hair.bob.01.back" }
     }
   },
   "palettes": {

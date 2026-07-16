@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- long hair · back mass -->
+  <path d="M500 140 C 330 140 258 260 262 420 C 264 540 250 660 236 780 C 230 840 244 900 268 920 C 300 890 318 850 326 800 C 334 850 330 900 318 950 L 682 950 C 670 900 666 850 674 800 C 682 850 700 890 732 920 C 756 900 770 840 764 780 C 750 660 736 540 738 420 C 742 260 670 140 500 140 Z" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M262 480 C 268 620 258 760 244 860 C 268 830 288 790 296 740 C 306 660 308 560 304 480 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.4"/>
+  <path d="M738 480 C 732 620 742 760 756 860 C 732 830 712 790 704 740 C 694 660 692 560 696 480 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.4"/>
+  <path d="M300 560 C 296 680 288 780 272 870" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="10" stroke-linecap="round" opacity="0.4"/>
+  <path d="M700 560 C 704 680 712 780 728 870" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="10" stroke-linecap="round" opacity="0.4"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <g id="br05-L">
+    <path d="M316 404 C 340 364 410 356 454 382" fill="none" style="stroke:var(--brow,#46203C)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M322 398 C 317 403 313 409 311 416" fill="none" style="stroke:var(--brow,#46203C)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <use href="#br05-L" transform="matrix(-1,0,0,1,1000,0)"/>
+</svg>

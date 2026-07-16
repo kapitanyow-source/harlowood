@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="es04-sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9C7E6"/>
+      <stop offset="0.45" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="es04-iris" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0.5" style="stop-color:var(--iris,#7A5CC4)"/>
+      <stop offset="0.85" style="stop-color:var(--iris-dark,#3F2B77)"/>
+    </radialGradient>
+    <clipPath id="es04-clip"><ellipse cx="390" cy="472" rx="72" ry="58"/></clipPath>
+    <clipPath id="es04-irisclip"><circle cx="390" cy="478" r="49"/></clipPath>
+  </defs>
+  <g id="es04-L">
+    <!-- eyeshadow lid band (stronger, feminine) -->
+    <path d="M304 462 C 314 402 348 372 390 372 C 432 372 466 402 476 462 C 462 414 430 392 390 392 C 350 392 318 414 304 462 Z" style="fill:var(--blush,#EE8E72)" opacity="0.8"/>
+    <ellipse cx="390" cy="472" rx="72" ry="58" fill="url(#es04-sclera)"/>
+    <g clip-path="url(#es04-clip)">
+      <circle cx="390" cy="478" r="49" fill="url(#es04-iris)"/>
+      <g clip-path="url(#es04-irisclip)">
+        <circle cx="390" cy="480" r="27" fill="#1E1428" opacity="0.95"/>
+        <ellipse cx="390" cy="442" rx="60" ry="23" fill="#2A1B33" opacity="0.3"/>
+        <path d="M350 508 A 51 51 0 0 0 430 508 A 58 42 0 0 1 350 508 Z" style="fill:var(--iris-light,#9B7FE0)" opacity="0.8"/>
+      </g>
+      <ellipse cx="372" cy="459" rx="12" ry="8" transform="rotate(-20 372 459)" fill="#FFFFFF" opacity="0.95"/>
+      <circle cx="411" cy="470" r="4" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+    <!-- lash lid crescent -->
+    <path d="M312 470 C 320 424 352 400 390 400 C 428 400 460 424 468 470 C 460 436 430 418 390 418 C 350 418 320 436 312 470 Z" fill="#33202F"/>
+    <!-- outer lash spikes (temple side) -->
+    <path d="M320 440 C 310 430 302 422 296 412 C 308 418 316 428 324 438 Z" fill="#33202F"/>
+    <path d="M314 456 C 302 450 292 444 284 436 C 296 440 306 448 316 454 Z" fill="#33202F"/>
+    <path d="M312 472 C 300 470 290 466 280 460 C 292 462 302 466 312 468 Z" fill="#33202F"/>
+    <!-- pink lower waterline -->
+    <path d="M330 512 C 355 536 425 536 450 512" fill="none" style="stroke:var(--blush,#EE8E72)" stroke-width="9" stroke-linecap="round" opacity="0.8"/>
+    <path d="M352 534 C 375 544 410 544 432 535" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <use href="#es04-L" transform="matrix(-1,0,0,1,1000,0)"/>
+</svg>

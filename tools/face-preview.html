@@ -99,6 +99,11 @@ async function render(){
   const stage = document.getElementById('stage');
   let out = '';
   for(const slot of manifest.zOrder){
+    if(slot === 'hairBack'){
+      const back = (manifest.slots.hair.back || {})[state.parts.hair];
+      if(back) out += '<g data-slot="hairBack">'+ await getSvg('hair', back) +'</g>';
+      continue;
+    }
     const id = state.parts[slot];
     out += '<g data-slot="'+slot+'">'+ await getSvg(slot, id) +'</g>';
   }
@@ -114,7 +119,7 @@ function buildSlotRows(){
   const box = document.getElementById('slots'); box.innerHTML='';
   for(const slot of manifest.zOrder){
     const s = manifest.slots[slot];
-    if(s.parts.length < 2) continue;
+    if(!s || s.parts.length < 2) continue;
     const row = document.createElement('div'); row.className='slotRow';
     const label = (s.labels && s.labels[state.parts[slot]]) || state.parts[slot];
     row.innerHTML = '<b>'+slot+'</b><button>◀</button><span>'+label+'</span><button>▶</button>';
@@ -144,14 +149,14 @@ function allSwatches(){
 }
 const rnd = a => a[Math.floor(Math.random()*a.length)];
 function randomState(){
-  const parts = {}; for(const slot of manifest.zOrder) parts[slot] = rnd(manifest.slots[slot].parts);
+  const parts = {}; for(const slot of manifest.zOrder){ if(manifest.slots[slot]) parts[slot] = rnd(manifest.slots[slot].parts); }
   return { parts, colors: { skin:rnd(manifest.palettes.skin), hair:rnd(manifest.palettes.hair), iris:rnd(manifest.palettes.iris), tee:rnd(manifest.palettes.tee) } };
 }
 
 // ---------- conceive (C2-lite: diploid draw + mutation; flat dominance) ----------
 function toGenome(s){ // preview states are phenotypes; treat as homozygous {e,c} pairs
   const g = {};
-  for(const slot of manifest.zOrder){ if(manifest.slots[slot].parts.length>1) g[slot]={e:s.parts[slot], c:s.parts[slot]}; }
+  for(const slot of manifest.zOrder){ if(manifest.slots[slot] && manifest.slots[slot].parts.length>1) g[slot]={e:s.parts[slot], c:s.parts[slot]}; }
   g.hairColour={e:s.colors.hair,c:s.colors.hair}; g.eyeColour={e:s.colors.iris,c:s.colors.iris};
   g.skin=s.colors.skin; return g;
 }
@@ -159,7 +164,8 @@ function conceive(gA, gB){
   const child = { parts:{}, colors:{ tee: rnd(manifest.palettes.tee) } };
   const draw = pair => Math.random()<0.5 ? pair.e : pair.c;
   for(const slot of manifest.zOrder){
-    const s = manifest.slots[slot]; if(s.parts.length<2){ child.parts[slot]=s.parts[0]; continue; }
+    const s = manifest.slots[slot]; if(!s) continue;
+    if(s.parts.length<2){ child.parts[slot]=s.parts[0]; continue; }
     let a = draw(gA[slot]), b = draw(gB[slot]);
     if(Math.random()<0.10) (Math.random()<0.5) ? a=rnd(s.parts) : b=rnd(s.parts);
     child.parts[slot] = Math.random()<0.5 ? a : b; // flat weights in preview
