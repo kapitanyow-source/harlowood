@@ -12,8 +12,12 @@
   <!-- ears -->
   <ellipse cx="272" cy="468" rx="58" ry="78" fill="url(#jaw01-earshade)"/>
   <ellipse cx="728" cy="468" rx="58" ry="78" fill="url(#jaw01-earshade)"/>
-  <ellipse cx="284" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.5"/>
-  <ellipse cx="716" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.5"/>
+  <ellipse cx="284" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
+  <ellipse cx="716" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
+  <path d="M290 436 C 258 444 254 490 284 502" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+  <path d="M286 508 C 278 517 268 518 261 512" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <path d="M710 436 C 742 444 746 490 716 502" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+  <path d="M714 508 C 722 517 732 518 739 512" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
   <ellipse cx="268" cy="452" rx="16" ry="22" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
   <ellipse cx="732" cy="452" rx="16" ry="22" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
   <!-- head: round -->

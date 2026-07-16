@@ -30,8 +30,12 @@
   <!-- ears -->
   <ellipse cx="272" cy="468" rx="58" ry="78" fill="url(#jaw01-earshade)"/>
   <ellipse cx="728" cy="468" rx="58" ry="78" fill="url(#jaw01-earshade)"/>
-  <ellipse cx="284" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.5"/>
-  <ellipse cx="716" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.5"/>
+  <ellipse cx="284" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
+  <ellipse cx="716" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
+  <path d="M290 436 C 258 444 254 490 284 502" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+  <path d="M286 508 C 278 517 268 518 261 512" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <path d="M710 436 C 742 444 746 490 716 502" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+  <path d="M714 508 C 722 517 732 518 739 512" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
   <ellipse cx="268" cy="452" rx="16" ry="22" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
   <ellipse cx="732" cy="452" rx="16" ry="22" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
   <!-- head: round -->
@@ -49,29 +53,33 @@
       <stop offset="0" stop-color="#C9C7E6"/>
       <stop offset="0.45" stop-color="#FFFFFF"/>
     </linearGradient>
-    <radialGradient id="es01-iris" cx="0.5" cy="0.42" r="0.6">
-      <stop offset="0.15" style="stop-color:var(--iris-light,#9B7FE0)"/>
-      <stop offset="0.6" style="stop-color:var(--iris,#7A5CC4)"/>
-      <stop offset="0.95" style="stop-color:var(--iris-dark,#3F2B77)"/>
+    <radialGradient id="es01-iris" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0.5" style="stop-color:var(--iris,#7A5CC4)"/>
+      <stop offset="0.85" style="stop-color:var(--iris-dark,#3F2B77)"/>
     </radialGradient>
     <clipPath id="es01-clip"><ellipse cx="390" cy="472" rx="74" ry="58"/></clipPath>
+    <clipPath id="es01-irisclip"><circle cx="390" cy="478" r="50"/></clipPath>
   </defs>
   <g id="es01-L">
+    <!-- rosy upper-lid band -->
+    <path d="M308 462 C 318 408 350 380 390 380 C 430 380 462 408 472 462 C 460 420 430 398 390 398 C 350 398 320 420 308 462 Z" style="fill:var(--blush,#EE8E72)" opacity="0.65"/>
     <ellipse cx="390" cy="472" rx="74" ry="58" fill="url(#es01-sclera)"/>
     <g clip-path="url(#es01-clip)">
       <circle cx="390" cy="478" r="50" fill="url(#es01-iris)"/>
-      <circle cx="390" cy="478" r="48" fill="none" style="stroke:var(--iris-dark,#3F2B77)" stroke-width="4" opacity="0.5"/>
-      <circle cx="390" cy="480" r="17" fill="#1E1428" opacity="0.92"/>
-      <ellipse cx="390" cy="440" rx="62" ry="24" fill="#2A1B33" opacity="0.32"/>
-      <ellipse cx="368" cy="456" rx="17" ry="11" transform="rotate(-20 368 456)" fill="#FFFFFF" opacity="0.95"/>
-      <circle cx="413" cy="503" r="6" fill="#FFFFFF" opacity="0.8"/>
-      <circle cx="401" cy="466" r="3" fill="#FFFFFF" opacity="0.6"/>
+      <g clip-path="url(#es01-irisclip)">
+        <circle cx="390" cy="480" r="28" fill="#1E1428" opacity="0.95"/>
+        <ellipse cx="390" cy="440" rx="62" ry="24" fill="#2A1B33" opacity="0.3"/>
+        <path d="M348 508 A 52 52 0 0 0 432 508 A 60 44 0 0 1 348 508 Z" style="fill:var(--iris-light,#9B7FE0)" opacity="0.8"/>
+      </g>
+      <ellipse cx="371" cy="459" rx="13" ry="8" transform="rotate(-20 371 459)" fill="#FFFFFF" opacity="0.95"/>
+      <circle cx="412" cy="470" r="4" fill="#FFFFFF" opacity="0.8"/>
     </g>
-    <!-- lash lid: tapered filled crescent, cuts the iris top -->
+    <!-- lash lid: tapered filled crescent -->
     <path d="M314 470 C 322 426 352 402 390 402 C 428 402 458 426 466 470 C 458 438 430 420 390 420 C 350 420 322 438 314 470 Z" fill="#33202F"/>
     <path d="M466 470 C 474 460 480 450 483 441 C 473 445 466 453 461 462 Z" fill="#33202F"/>
-    <path d="M320 424 C 348 390 432 390 460 424" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
-    <path d="M352 528 C 375 540 410 540 432 529" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+    <!-- pink lower waterline -->
+    <path d="M330 512 C 355 536 425 536 450 512" fill="none" style="stroke:var(--blush,#EE8E72)" stroke-width="9" stroke-linecap="round" opacity="0.8"/>
+    <path d="M352 534 C 375 544 410 544 432 535" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
   </g>
   <use href="#es01-L" transform="matrix(-1,0,0,1,1000,0)"/>
 </g><g data-slot="brows">
@@ -80,22 +88,36 @@
   </g>
   <use href="#br01-L" transform="matrix(-1,0,0,1,1000,0)"/>
 </g><g data-slot="nose">
-  <path d="M472 556 C 470 582 530 582 528 556 C 526 538 514 524 500 524 C 486 524 474 538 472 556 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
-  <ellipse cx="496" cy="548" rx="12" ry="8" style="fill:var(--skin-light,#FCD2BA)" opacity="0.85"/>
-  <circle cx="509" cy="540" r="3.5" fill="#FFFFFF" opacity="0.9"/>
-  <path d="M473 566 C 468 572 469 577 475 580" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
-  <path d="M527 566 C 532 572 531 577 525 580" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <!-- button nose · v3: bigger soft wedge with base shadow -->
+  <path d="M462 566 C 456 588 468 598 500 598 C 532 598 544 588 538 566 C 534 542 520 522 500 522 C 480 522 466 542 462 566 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.45"/>
+  <!-- bridge side accents -->
+  <path d="M470 534 C 466 544 464 554 463 564" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <path d="M530 534 C 534 544 536 554 537 564" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <!-- base shadow "moustache" -->
+  <path d="M464 580 C 476 594 524 594 536 580 C 528 600 472 600 464 580 Z" style="fill:var(--skin-deep,#C97455)" opacity="0.55"/>
+  <!-- nostril curves -->
+  <path d="M468 570 C 462 576 462 582 468 586" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <path d="M532 570 C 538 576 538 582 532 586" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <!-- tip highlight -->
+  <ellipse cx="495" cy="556" rx="14" ry="9" style="fill:var(--skin-light,#FCD2BA)" opacity="0.9"/>
+  <ellipse cx="508" cy="546" rx="6" ry="4" fill="#FFFFFF" opacity="0.9"/>
 </g><g data-slot="mouth">
   <defs>
-    <clipPath id="mo02-clip"><path d="M444 652 C 470 680 530 680 556 652 C 554 702 446 702 444 652 Z"/></clipPath>
+    <clipPath id="mo02-clip"><path d="M438 652 C 458 668 478 664 500 660 C 522 664 542 668 562 652 C 560 706 440 706 438 652 Z"/></clipPath>
   </defs>
-  <path d="M444 652 C 470 680 530 680 556 652 C 554 702 446 702 444 652 Z" fill="#7E2A3C"/>
+  <!-- interior with wavy cupid top edge -->
+  <path d="M438 652 C 458 668 478 664 500 660 C 522 664 542 668 562 652 C 560 706 440 706 438 652 Z" fill="#6E2340"/>
   <g clip-path="url(#mo02-clip)">
-    <path d="M440 646 C 470 674 530 674 560 646 L560 668 C 530 682 470 682 440 668 Z" fill="#FFFFFF"/>
-    <path d="M444 690 C 470 676 530 676 556 690 L556 700 L444 700 Z" style="fill:var(--lip-light,#F0907E)"/>
+    <!-- teeth -->
+    <path d="M436 644 C 466 672 534 672 564 644 L564 664 C 534 680 466 680 436 664 Z" fill="#FFF6F4"/>
+    <!-- tongue -->
+    <ellipse cx="500" cy="700" rx="42" ry="18" fill="#C4506A"/>
   </g>
-  <path d="M444 652 C 470 680 530 680 556 652" fill="none" style="stroke:var(--lip-dark,#9E3A34)" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
-  <path d="M452 692 C 476 706 524 706 548 692" fill="none" style="stroke:var(--lip,#D2604F)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  <!-- pale lower lip band -->
+  <path d="M446 688 C 472 706 528 706 554 688 C 540 706 460 706 446 688 Z" style="fill:var(--lip-light,#F0907E)" opacity="0.95"/>
+  <!-- corner folds -->
+  <path d="M434 650 C 428 654 425 660 425 666" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M566 650 C 572 654 575 660 575 666" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
 </g><g data-slot="hair">
   <!-- wavy quiff · v2: chunked shapes, filled swoosh highlights -->
   <path d="M282 428 C 268 288 316 170 430 140 C 452 108 502 94 540 106 C 590 84 650 100 672 140 C 736 168 748 250 726 316 C 744 368 736 408 722 436 C 700 368 682 322 648 296 C 556 330 436 330 356 300 C 320 330 298 380 282 428 Z" style="fill:var(--hair,#6E3A56)"/>

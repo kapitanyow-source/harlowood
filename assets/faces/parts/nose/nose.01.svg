@@ -1,7 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <path d="M472 556 C 470 582 530 582 528 556 C 526 538 514 524 500 524 C 486 524 474 538 472 556 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
-  <ellipse cx="496" cy="548" rx="12" ry="8" style="fill:var(--skin-light,#FCD2BA)" opacity="0.85"/>
-  <circle cx="509" cy="540" r="3.5" fill="#FFFFFF" opacity="0.9"/>
-  <path d="M473 566 C 468 572 469 577 475 580" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
-  <path d="M527 566 C 532 572 531 577 525 580" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <!-- button nose · v3: bigger soft wedge with base shadow -->
+  <path d="M462 566 C 456 588 468 598 500 598 C 532 598 544 588 538 566 C 534 542 520 522 500 522 C 480 522 466 542 462 566 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.45"/>
+  <!-- bridge side accents -->
+  <path d="M470 534 C 466 544 464 554 463 564" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <path d="M530 534 C 534 544 536 554 537 564" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <!-- base shadow "moustache" -->
+  <path d="M464 580 C 476 594 524 594 536 580 C 528 600 472 600 464 580 Z" style="fill:var(--skin-deep,#C97455)" opacity="0.55"/>
+  <!-- nostril curves -->
+  <path d="M468 570 C 462 576 462 582 468 586" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <path d="M532 570 C 538 576 538 582 532 586" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <!-- tip highlight -->
+  <ellipse cx="495" cy="556" rx="14" ry="9" style="fill:var(--skin-light,#FCD2BA)" opacity="0.9"/>
+  <ellipse cx="508" cy="546" rx="6" ry="4" fill="#FFFFFF" opacity="0.9"/>
 </svg>

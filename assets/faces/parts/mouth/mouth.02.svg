@@ -1,12 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
   <defs>
-    <clipPath id="mo02-clip"><path d="M444 652 C 470 680 530 680 556 652 C 554 702 446 702 444 652 Z"/></clipPath>
+    <clipPath id="mo02-clip"><path d="M438 652 C 458 668 478 664 500 660 C 522 664 542 668 562 652 C 560 706 440 706 438 652 Z"/></clipPath>
   </defs>
-  <path d="M444 652 C 470 680 530 680 556 652 C 554 702 446 702 444 652 Z" fill="#7E2A3C"/>
+  <!-- interior with wavy cupid top edge -->
+  <path d="M438 652 C 458 668 478 664 500 660 C 522 664 542 668 562 652 C 560 706 440 706 438 652 Z" fill="#6E2340"/>
   <g clip-path="url(#mo02-clip)">
-    <path d="M440 646 C 470 674 530 674 560 646 L560 668 C 530 682 470 682 440 668 Z" fill="#FFFFFF"/>
-    <path d="M444 690 C 470 676 530 676 556 690 L556 700 L444 700 Z" style="fill:var(--lip-light,#F0907E)"/>
+    <!-- teeth -->
+    <path d="M436 644 C 466 672 534 672 564 644 L564 664 C 534 680 466 680 436 664 Z" fill="#FFF6F4"/>
+    <!-- tongue -->
+    <ellipse cx="500" cy="700" rx="42" ry="18" fill="#C4506A"/>
   </g>
-  <path d="M444 652 C 470 680 530 680 556 652" fill="none" style="stroke:var(--lip-dark,#9E3A34)" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
-  <path d="M452 692 C 476 706 524 706 548 692" fill="none" style="stroke:var(--lip,#D2604F)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  <!-- pale lower lip band -->
+  <path d="M446 688 C 472 706 528 706 554 688 C 540 706 460 706 446 688 Z" style="fill:var(--lip-light,#F0907E)" opacity="0.95"/>
+  <!-- corner folds -->
+  <path d="M434 650 C 428 654 425 660 425 666" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M566 650 C 572 654 575 660 575 666" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
 </svg>
