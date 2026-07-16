@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<g data-scaled="1.18" transform="translate(-90.00 -108.84) scale(1.18)">
   <path d="M454 630 C 476 654 524 654 546 630 C 540 664 460 664 454 630 Z" style="fill:var(--lip,#D2604F)" opacity="0.9"/>
   <path d="M450 626 C 474 650 526 650 550 626" fill="none" style="stroke:var(--lip-dark,#9E3A34)" stroke-width="7" stroke-linecap="round"/>
   <ellipse cx="500" cy="647" rx="19" ry="6" fill="#FFFFFF" opacity="0.3"/>
   <circle cx="446" cy="626" r="4" style="fill:var(--lip-dark,#9E3A34)" opacity="0.6"/>
   <circle cx="554" cy="626" r="4" style="fill:var(--lip-dark,#9E3A34)" opacity="0.6"/>
+</g>
 </svg>

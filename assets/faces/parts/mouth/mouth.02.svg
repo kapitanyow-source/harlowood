@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<g data-scaled="1.18" transform="translate(-90.00 -108.84) scale(1.18)">
   <defs>
     <clipPath id="mo02-clip"><path d="M440 620 C 460 636 480 632 500 628 C 520 632 540 636 560 620 C 558 672 442 672 440 620 Z"/></clipPath>
   </defs>
@@ -13,4 +14,5 @@
   <!-- corner folds -->
   <path d="M436 618 C 430 622 427 628 427 634" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
   <path d="M564 618 C 570 622 573 628 573 634" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+</g>
 </svg>

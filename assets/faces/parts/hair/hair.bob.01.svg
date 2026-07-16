@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
   <!-- bob · front: cap + full straight fringe -->
-  <path d="M278 470 C 258 280 336 126 500 124 C 664 126 742 280 722 470 C 714 424 706 396 694 376 C 646 390 566 396 500 394 C 434 396 354 390 306 376 C 294 396 286 424 278 470 Z" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M278 470 C 258 280 336 126 500 124 C 664 126 742 280 722 470 C 714 424 706 386 694 356 C 646 370 566 376 500 374 C 434 376 354 370 306 356 C 294 386 286 424 278 470 Z" style="fill:var(--hair,#6E3A56)"/>
   <!-- under-fringe shadow with soft scallop dips -->
-  <path d="M306 376 C 354 390 434 396 500 394 C 566 396 646 390 694 376 C 660 396 600 406 552 402 C 534 410 466 410 448 402 C 400 406 340 396 306 376 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.45"/>
+  <path d="M306 356 C 354 370 434 376 500 374 C 566 376 646 370 694 356 C 660 376 600 386 552 382 C 534 390 466 390 448 382 C 400 386 340 376 306 356 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.45"/>
   <!-- fringe strand accents -->
-  <path d="M400 380 C 408 366 420 358 436 356 C 424 368 416 378 412 390 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
-  <path d="M576 382 C 582 366 592 356 606 352 C 596 364 588 376 586 390 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M400 360 C 408 346 420 338 436 336 C 424 348 416 358 412 370 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M576 362 C 582 346 592 336 606 332 C 596 344 588 356 586 370 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
   <!-- sheen -->
   <path d="M338 244 C 390 194 462 172 536 178 C 462 186 398 212 350 260 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.55"/>
 </svg>

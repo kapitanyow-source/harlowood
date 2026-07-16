@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<g data-scaled="1.15" transform="translate(-75.00 -81.75) scale(1.15)">
   <!-- narrow bridge nose · compact, raised -->
   <path d="M497 490 C 494 510 493 524 491 536" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
   <path d="M482 542 C 482 560 518 560 518 542 C 517 532 508 524 500 524 C 492 524 483 532 482 542 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
@@ -8,4 +9,5 @@
   <circle cx="505" cy="529" r="3" fill="#FFFFFF" opacity="0.9"/>
   <path d="M483 546 C 479 551 480 555 485 558" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
   <path d="M517 546 C 521 551 520 555 515 558" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+</g>
 </svg>

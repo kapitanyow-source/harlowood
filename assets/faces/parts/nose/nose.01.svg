@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<g data-scaled="1.15" transform="translate(-75.00 -81.75) scale(1.15)">
   <!-- button nose · compact, raised -->
   <path d="M464 548 C 458 570 470 580 500 580 C 530 580 542 570 536 548 C 532 526 518 510 500 510 C 482 510 468 526 464 548 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.45"/>
   <path d="M472 520 C 468 530 466 540 465 548" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
@@ -11,4 +12,5 @@
   <!-- tip highlight -->
   <ellipse cx="495" cy="538" rx="13" ry="8" style="fill:var(--skin-light,#FCD2BA)" opacity="0.9"/>
   <ellipse cx="507" cy="529" rx="5" ry="4" fill="#FFFFFF" opacity="0.9"/>
+</g>
 </svg>

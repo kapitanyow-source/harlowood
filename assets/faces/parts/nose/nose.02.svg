@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<g data-scaled="1.15" transform="translate(-75.00 -81.75) scale(1.15)">
   <!-- wide soft nose · compact, raised -->
   <path d="M458 546 C 454 570 546 570 542 546 C 540 530 524 516 500 516 C 476 516 460 530 458 546 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
   <circle cx="466" cy="552" r="13" style="fill:var(--skin-dark,#E39473)" opacity="0.4"/>
@@ -9,4 +10,5 @@
   <circle cx="510" cy="527" r="3.5" fill="#FFFFFF" opacity="0.9"/>
   <path d="M468 556 C 462 562 463 567 470 570" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
   <path d="M532 556 C 538 562 537 567 530 570" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+</g>
 </svg>
