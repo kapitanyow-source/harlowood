@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <path d="M456 560 C 452 586 548 586 544 560 C 542 543 526 529 500 529 C 474 529 458 543 456 560 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
-  <circle cx="464" cy="566" r="14" style="fill:var(--skin-dark,#E39473)" opacity="0.4"/>
-  <circle cx="536" cy="566" r="14" style="fill:var(--skin-dark,#E39473)" opacity="0.4"/>
-  <ellipse cx="495" cy="549" rx="16" ry="9" style="fill:var(--skin-light,#FCD2BA)" opacity="0.85"/>
-  <circle cx="512" cy="541" r="3.5" fill="#FFFFFF" opacity="0.9"/>
-  <path d="M466 570 C 460 576 461 581 468 584" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
-  <path d="M534 570 C 540 576 539 581 532 584" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <!-- wide soft nose · compact, raised -->
+  <path d="M458 546 C 454 570 546 570 542 546 C 540 530 524 516 500 516 C 476 516 460 530 458 546 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
+  <circle cx="466" cy="552" r="13" style="fill:var(--skin-dark,#E39473)" opacity="0.4"/>
+  <circle cx="534" cy="552" r="13" style="fill:var(--skin-dark,#E39473)" opacity="0.4"/>
+  <!-- base shadow -->
+  <path d="M462 560 C 476 574 524 574 538 560 C 528 580 472 580 462 560 Z" style="fill:var(--skin-deep,#C97455)" opacity="0.5"/>
+  <ellipse cx="495" cy="535" rx="15" ry="8" style="fill:var(--skin-light,#FCD2BA)" opacity="0.85"/>
+  <circle cx="510" cy="527" r="3.5" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M468 556 C 462 562 463 567 470 570" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M532 556 C 538 562 537 567 530 570" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
 </svg>

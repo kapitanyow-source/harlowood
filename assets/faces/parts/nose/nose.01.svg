@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <!-- button nose · v3: bigger soft wedge with base shadow -->
-  <path d="M462 566 C 456 588 468 598 500 598 C 532 598 544 588 538 566 C 534 542 520 522 500 522 C 480 522 466 542 462 566 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.45"/>
-  <!-- bridge side accents -->
-  <path d="M470 534 C 466 544 464 554 463 564" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
-  <path d="M530 534 C 534 544 536 554 537 564" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
-  <!-- base shadow "moustache" -->
-  <path d="M464 580 C 476 594 524 594 536 580 C 528 600 472 600 464 580 Z" style="fill:var(--skin-deep,#C97455)" opacity="0.55"/>
+  <!-- button nose · compact, raised -->
+  <path d="M464 548 C 458 570 470 580 500 580 C 530 580 542 570 536 548 C 532 526 518 510 500 510 C 482 510 468 526 464 548 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.45"/>
+  <path d="M472 520 C 468 530 466 540 465 548" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <path d="M528 520 C 532 530 534 540 535 548" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <!-- base shadow -->
+  <path d="M466 562 C 478 576 522 576 534 562 C 526 582 474 582 466 562 Z" style="fill:var(--skin-deep,#C97455)" opacity="0.55"/>
   <!-- nostril curves -->
-  <path d="M468 570 C 462 576 462 582 468 586" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
-  <path d="M532 570 C 538 576 538 582 532 586" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <path d="M470 552 C 464 558 464 564 470 568" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+  <path d="M530 552 C 536 558 536 564 530 568" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
   <!-- tip highlight -->
-  <ellipse cx="495" cy="556" rx="14" ry="9" style="fill:var(--skin-light,#FCD2BA)" opacity="0.9"/>
-  <ellipse cx="508" cy="546" rx="6" ry="4" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="495" cy="538" rx="13" ry="8" style="fill:var(--skin-light,#FCD2BA)" opacity="0.9"/>
+  <ellipse cx="507" cy="529" rx="5" ry="4" fill="#FFFFFF" opacity="0.9"/>
 </svg>

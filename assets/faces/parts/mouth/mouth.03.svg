@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <path d="M450 658 C 468 644 486 646 500 655 C 514 646 532 644 550 658 C 536 670 464 670 450 658 Z" style="fill:var(--lip-dark,#9E3A34)"/>
-  <path d="M452 662 C 462 688 538 688 548 662 C 532 674 468 674 452 662 Z" style="fill:var(--lip,#D2604F)"/>
-  <ellipse cx="500" cy="674" rx="34" ry="10" style="fill:var(--lip,#D2604F)"/>
-  <ellipse cx="500" cy="672" rx="18" ry="5" fill="#FFFFFF" opacity="0.35"/>
+  <path d="M452 626 C 470 612 486 614 500 622 C 514 614 530 612 548 626 C 534 638 466 638 452 626 Z" style="fill:var(--lip-dark,#9E3A34)"/>
+  <path d="M454 630 C 464 656 536 656 546 630 C 530 642 470 642 454 630 Z" style="fill:var(--lip,#D2604F)"/>
+  <ellipse cx="500" cy="640" rx="32" ry="10" style="fill:var(--lip,#D2604F)"/>
+  <ellipse cx="500" cy="638" rx="16" ry="5" fill="#FFFFFF" opacity="0.35"/>
 </svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <!-- full lips with defined cupid's bow -->
-  <path d="M446 660 C 462 644 480 642 493 651 C 496 647 504 647 507 651 C 520 642 538 644 554 660 C 538 674 462 674 446 660 Z" style="fill:var(--lip-dark,#9E3A34)"/>
-  <path d="M448 664 C 460 696 540 696 552 664 C 534 678 466 678 448 664 Z" style="fill:var(--lip,#D2604F)"/>
-  <ellipse cx="500" cy="676" rx="38" ry="13" style="fill:var(--lip,#D2604F)"/>
-  <path d="M446 660 C 462 668 538 668 554 660" fill="none" style="stroke:var(--lip-dark,#9E3A34)" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
-  <ellipse cx="488" cy="674" rx="13" ry="5" fill="#FFFFFF" opacity="0.25"/>
+  <!-- full lips with defined cupid's bow · raised -->
+  <path d="M448 626 C 464 610 481 608 493 617 C 496 613 504 613 507 617 C 519 608 536 610 552 626 C 536 640 464 640 448 626 Z" style="fill:var(--lip-dark,#9E3A34)"/>
+  <path d="M450 630 C 462 660 538 660 550 630 C 532 644 468 644 450 630 Z" style="fill:var(--lip,#D2604F)"/>
+  <ellipse cx="500" cy="641" rx="36" ry="12" style="fill:var(--lip,#D2604F)"/>
+  <path d="M448 626 C 464 634 536 634 552 626" fill="none" style="stroke:var(--lip-dark,#9E3A34)" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="488" cy="640" rx="12" ry="5" fill="#FFFFFF" opacity="0.25"/>
 </svg>

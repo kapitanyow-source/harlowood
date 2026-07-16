@@ -1,18 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
   <defs>
-    <clipPath id="mo02-clip"><path d="M438 652 C 458 668 478 664 500 660 C 522 664 542 668 562 652 C 560 706 440 706 438 652 Z"/></clipPath>
+    <clipPath id="mo02-clip"><path d="M440 620 C 460 636 480 632 500 628 C 520 632 540 636 560 620 C 558 672 442 672 440 620 Z"/></clipPath>
   </defs>
   <!-- interior with wavy cupid top edge -->
-  <path d="M438 652 C 458 668 478 664 500 660 C 522 664 542 668 562 652 C 560 706 440 706 438 652 Z" fill="#6E2340"/>
+  <path d="M440 620 C 460 636 480 632 500 628 C 520 632 540 636 560 620 C 558 672 442 672 440 620 Z" fill="#6E2340"/>
   <g clip-path="url(#mo02-clip)">
-    <!-- teeth -->
-    <path d="M436 644 C 466 672 534 672 564 644 L564 664 C 534 680 466 680 436 664 Z" fill="#FFF6F4"/>
-    <!-- tongue -->
-    <ellipse cx="500" cy="700" rx="42" ry="18" fill="#C4506A"/>
+    <path d="M438 612 C 468 640 532 640 562 612 L562 632 C 532 648 468 648 438 632 Z" fill="#FFF6F4"/>
+    <ellipse cx="500" cy="666" rx="40" ry="17" fill="#C4506A"/>
   </g>
   <!-- pale lower lip band -->
-  <path d="M446 688 C 472 706 528 706 554 688 C 540 706 460 706 446 688 Z" style="fill:var(--lip-light,#F0907E)" opacity="0.95"/>
+  <path d="M448 654 C 473 672 527 672 552 654 C 538 672 462 672 448 654 Z" style="fill:var(--lip-light,#F0907E)" opacity="0.95"/>
   <!-- corner folds -->
-  <path d="M434 650 C 428 654 425 660 425 666" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
-  <path d="M566 650 C 572 654 575 660 575 666" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M436 618 C 430 622 427 628 427 634" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M564 618 C 570 622 573 628 573 634" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
 </svg>

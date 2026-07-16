@@ -9,24 +9,22 @@
       <stop offset="1" style="stop-color:var(--skin-dark,#E39473)"/>
     </radialGradient>
   </defs>
-  <!-- ears -->
-  <ellipse cx="272" cy="468" rx="58" ry="78" fill="url(#jaw01-earshade)"/>
-  <ellipse cx="728" cy="468" rx="58" ry="78" fill="url(#jaw01-earshade)"/>
-  <ellipse cx="284" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
-  <ellipse cx="716" cy="468" rx="30" ry="45" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
-  <path d="M290 436 C 258 444 254 490 284 502" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
-  <path d="M286 508 C 278 517 268 518 261 512" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
-  <path d="M710 436 C 742 444 746 490 716 502" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
-  <path d="M714 508 C 722 517 732 518 739 512" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
-  <ellipse cx="268" cy="452" rx="16" ry="22" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
-  <ellipse cx="732" cy="452" rx="16" ry="22" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
-  <!-- head: round -->
-  <path d="M500 150 C 332 150 278 292 281 430 C 284 574 368 692 500 700 C 632 692 716 574 719 430 C 722 292 668 150 500 150 Z" fill="url(#jaw01-shade)"/>
+  <!-- ears: small, tucked, eye-line height -->
+  <ellipse cx="276" cy="440" rx="46" ry="62" fill="url(#jaw01-earshade)"/>
+  <ellipse cx="724" cy="440" rx="46" ry="62" fill="url(#jaw01-earshade)"/>
+  <ellipse cx="286" cy="440" rx="24" ry="36" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
+  <ellipse cx="714" cy="440" rx="24" ry="36" style="fill:var(--skin-deep,#C97455)" opacity="0.3"/>
+  <path d="M282 414 C 256 422 252 458 278 468" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+  <path d="M280 474 C 273 482 264 483 258 478" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M718 414 C 744 422 748 458 722 468" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+  <path d="M720 474 C 727 482 736 483 742 478" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <!-- head: round, compact lower face -->
+  <path d="M500 150 C 340 150 286 286 288 415 C 290 540 362 656 500 666 C 638 656 710 540 712 415 C 714 286 660 150 500 150 Z" fill="url(#jaw01-shade)"/>
   <!-- forehead highlight -->
-  <ellipse cx="500" cy="322" rx="172" ry="112" style="fill:var(--skin-light,#FCD2BA)" opacity="0.32"/>
+  <ellipse cx="500" cy="315" rx="165" ry="105" style="fill:var(--skin-light,#FCD2BA)" opacity="0.32"/>
   <!-- cheek blush -->
-  <ellipse cx="366" cy="562" rx="60" ry="38" style="fill:var(--blush,#EE8E72)" opacity="0.5"/>
-  <ellipse cx="634" cy="562" rx="60" ry="38" style="fill:var(--blush,#EE8E72)" opacity="0.5"/>
+  <ellipse cx="370" cy="535" rx="54" ry="34" style="fill:var(--blush,#EE8E72)" opacity="0.5"/>
+  <ellipse cx="630" cy="535" rx="54" ry="34" style="fill:var(--blush,#EE8E72)" opacity="0.5"/>
   <!-- chin shade -->
-  <ellipse cx="500" cy="666" rx="58" ry="20" style="fill:var(--skin-dark,#E39473)" opacity="0.3"/>
+  <ellipse cx="500" cy="636" rx="52" ry="18" style="fill:var(--skin-dark,#E39473)" opacity="0.3"/>
 </svg>
