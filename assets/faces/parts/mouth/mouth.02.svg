@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <clipPath id="mo02-clip"><path d="M444 652 C 470 680 530 680 556 652 C 554 702 446 702 444 652 Z"/></clipPath>
+  </defs>
+  <path d="M444 652 C 470 680 530 680 556 652 C 554 702 446 702 444 652 Z" fill="#7E2A3C"/>
+  <g clip-path="url(#mo02-clip)">
+    <path d="M440 646 C 470 674 530 674 560 646 L560 668 C 530 682 470 682 440 668 Z" fill="#FFFFFF"/>
+    <path d="M444 690 C 470 676 530 676 556 690 L556 700 L444 700 Z" style="fill:var(--lip-light,#F0907E)"/>
+  </g>
+  <path d="M444 652 C 470 680 530 680 556 652" fill="none" style="stroke:var(--lip-dark,#9E3A34)" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M452 692 C 476 706 524 706 548 692" fill="none" style="stroke:var(--lip,#D2604F)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <g id="br03-L">
+    <path d="M320 384 C 346 370 398 376 452 398 C 460 404 456 418 444 416 C 400 402 352 396 332 398 C 320 396 315 390 320 384 Z" style="fill:var(--brow,#46203C)"/>
+  </g>
+  <use href="#br03-L" transform="matrix(-1,0,0,1,1000,0)"/>
+</svg>

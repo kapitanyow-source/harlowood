@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- straight, side-swept -->
+  <path d="M276 470 C 246 300 300 128 500 118 C 700 128 754 300 724 470 C 712 402 700 352 664 314 C 596 356 560 300 520 258 C 470 320 380 350 336 312 C 302 350 290 402 276 470 Z" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M336 312 C 420 356 560 350 664 314 C 640 262 600 234 545 228 C 470 240 386 266 336 312 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.35"/>
+  <path d="M360 222 C 430 190 522 186 592 206" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="12" stroke-linecap="round" opacity="0.7"/>
+  <path d="M332 298 C 380 266 440 248 482 244" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+</svg>

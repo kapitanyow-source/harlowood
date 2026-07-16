@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- cornrow cap -->
+  <path d="M282 430 C 272 250 360 132 500 130 C 640 132 728 250 718 430 C 690 330 640 272 500 272 C 360 272 310 330 282 430 Z" style="fill:var(--hair,#6E3A56)"/>
+  <!-- braid bumps along silhouette -->
+  <circle cx="310" cy="322" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="340" cy="258" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="385" cy="206" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="440" cy="172" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="500" cy="160" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="560" cy="172" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="615" cy="206" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="660" cy="258" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="690" cy="322" r="17" style="fill:var(--hair,#6E3A56)"/>
+  <!-- row partings -->
+  <path d="M366 292 C 376 234 416 192 468 176" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M430 296 C 434 240 462 202 500 190" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M500 300 C 500 244 500 206 500 168" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M570 296 C 566 240 538 202 500 190" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M634 292 C 624 234 584 192 532 176" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <!-- hanging side braids -->
+  <rect x="288" y="416" width="12" height="140" rx="6" style="fill:var(--hair,#6E3A56)"/>
+  <rect x="700" y="416" width="12" height="140" rx="6" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="294" cy="560" r="9" style="fill:var(--hair-dark,#46203C)"/>
+  <circle cx="706" cy="560" r="9" style="fill:var(--hair-dark,#46203C)"/>
+  <!-- sheen -->
+  <path d="M400 210 C 450 186 550 186 600 210" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="9" stroke-linecap="round" opacity="0.45"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- wavy quiff -->
+  <path d="M280 440 C 262 300 298 172 420 142 C 402 112 442 88 492 96 C 522 70 586 74 612 106 C 682 98 732 152 726 222 C 762 300 744 380 722 440 C 706 372 690 322 656 294 C 560 330 430 330 352 298 C 316 330 296 382 280 440 Z" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M352 298 C 440 328 560 328 656 294 C 636 260 600 240 560 238 C 480 252 400 268 352 298 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.32"/>
+  <path d="M470 132 C 518 108 570 112 602 140" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="12" stroke-linecap="round" opacity="0.7"/>
+  <path d="M330 250 C 360 210 404 184 448 176" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+</svg>

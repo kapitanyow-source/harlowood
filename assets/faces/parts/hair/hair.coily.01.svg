@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- coily rounded crown -->
+  <circle cx="500" cy="185" r="120" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="385" cy="210" r="100" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="615" cy="210" r="100" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="305" cy="300" r="88" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="695" cy="300" r="88" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="272" cy="398" r="70" style="fill:var(--hair,#6E3A56)"/>
+  <circle cx="728" cy="398" r="70" style="fill:var(--hair,#6E3A56)"/>
+  <path d="M270 400 C 268 262 360 172 500 172 C 640 172 732 262 730 400 C 700 330 620 302 500 302 C 380 302 300 330 270 400 Z" style="fill:var(--hair,#6E3A56)"/>
+  <!-- curl wisps -->
+  <path d="M352 118 C 344 104 356 92 370 98 C 382 103 380 118 368 122" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M560 84 C 556 70 572 62 583 70 C 592 77 588 92 576 93" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M676 150 C 686 140 700 148 698 162 C 696 174 682 176 675 168" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M242 330 C 230 326 228 310 240 304 C 251 299 261 310 257 320" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M760 336 C 772 332 780 344 774 355 C 769 364 756 362 753 353" fill="none" style="stroke:var(--hair-dark,#46203C)" stroke-width="5" stroke-linecap="round"/>
+  <!-- sheen -->
+  <path d="M392 130 C 440 106 520 102 578 118" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="11" stroke-linecap="round" opacity="0.5"/>
+</svg>

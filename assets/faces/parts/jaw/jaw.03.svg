@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <radialGradient id="jaw03-shade" cx="0.5" cy="0.38" r="0.78">
+      <stop offset="0.55" style="stop-color:var(--skin,#F5B598)"/>
+      <stop offset="1" style="stop-color:var(--skin-dark,#E39473)"/>
+    </radialGradient>
+    <radialGradient id="jaw03-earshade" cx="0.42" cy="0.42" r="0.75">
+      <stop offset="0.5" style="stop-color:var(--skin,#F5B598)"/>
+      <stop offset="1" style="stop-color:var(--skin-dark,#E39473)"/>
+    </radialGradient>
+  </defs>
+  <!-- ears -->
+  <ellipse cx="276" cy="462" rx="56" ry="76" fill="url(#jaw03-earshade)"/>
+  <ellipse cx="724" cy="462" rx="56" ry="76" fill="url(#jaw03-earshade)"/>
+  <ellipse cx="288" cy="462" rx="29" ry="44" style="fill:var(--skin-deep,#C97455)" opacity="0.5"/>
+  <ellipse cx="712" cy="462" rx="29" ry="44" style="fill:var(--skin-deep,#C97455)" opacity="0.5"/>
+  <ellipse cx="272" cy="446" rx="15" ry="21" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
+  <ellipse cx="728" cy="446" rx="15" ry="21" style="fill:var(--blush,#EE8E72)" opacity="0.45"/>
+  <!-- head: heart (full cheeks, tapered chin) -->
+  <path d="M500 150 C 334 150 282 290 289 426 C 295 542 382 656 500 704 C 618 656 705 542 711 426 C 718 290 666 150 500 150 Z" fill="url(#jaw03-shade)"/>
+  <!-- forehead highlight -->
+  <ellipse cx="500" cy="320" rx="170" ry="110" style="fill:var(--skin-light,#FCD2BA)" opacity="0.32"/>
+  <!-- cheek blush -->
+  <ellipse cx="372" cy="556" rx="58" ry="37" style="fill:var(--blush,#EE8E72)" opacity="0.5"/>
+  <ellipse cx="628" cy="556" rx="58" ry="37" style="fill:var(--blush,#EE8E72)" opacity="0.5"/>
+  <!-- chin shade -->
+  <ellipse cx="500" cy="668" rx="48" ry="18" style="fill:var(--skin-dark,#E39473)" opacity="0.3"/>
+</svg>

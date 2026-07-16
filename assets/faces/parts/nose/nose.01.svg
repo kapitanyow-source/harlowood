@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <path d="M472 556 C 470 582 530 582 528 556 C 526 538 514 524 500 524 C 486 524 474 538 472 556 Z" style="fill:var(--skin-dark,#E39473)" opacity="0.5"/>
+  <ellipse cx="496" cy="548" rx="12" ry="8" style="fill:var(--skin-light,#FCD2BA)" opacity="0.85"/>
+  <circle cx="509" cy="540" r="3.5" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M473 566 C 468 572 469 577 475 580" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M527 566 C 532 572 531 577 525 580" fill="none" style="stroke:var(--skin-deep,#C97455)" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+</svg>

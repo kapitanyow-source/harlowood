@@ -1,0 +1,55 @@
+{
+  "canvas": 1000,
+  "age": "child",
+  "zOrder": ["torso", "jaw", "eyes", "brows", "nose", "mouth", "hair"],
+  "slots": {
+    "torso": {
+      "genomeSlot": null,
+      "tint": "tee",
+      "parts": ["torso.01"]
+    },
+    "jaw": {
+      "genomeSlot": "jaw",
+      "tint": "skin",
+      "parts": ["jaw.01", "jaw.02", "jaw.03"],
+      "labels": { "jaw.01": "Round", "jaw.02": "Square", "jaw.03": "Heart" }
+    },
+    "eyes": {
+      "genomeSlot": "eyeShape",
+      "tint": "iris",
+      "parts": ["eyeshape.01", "eyeshape.02", "eyeshape.03"],
+      "labels": { "eyeshape.01": "Round", "eyeshape.02": "Almond", "eyeshape.03": "Monolid" }
+    },
+    "brows": {
+      "genomeSlot": "brows",
+      "tint": "hair",
+      "parts": ["brow.01", "brow.02", "brow.03", "brow.04"],
+      "labels": { "brow.01": "Soft arc", "brow.02": "Thick straight", "brow.03": "Bold angled", "brow.04": "Thin arch" }
+    },
+    "nose": {
+      "genomeSlot": "nose",
+      "tint": "skin",
+      "parts": ["nose.01", "nose.02", "nose.03"],
+      "labels": { "nose.01": "Button", "nose.02": "Wide soft", "nose.03": "Narrow bridge" }
+    },
+    "mouth": {
+      "genomeSlot": "mouth",
+      "tint": "lip",
+      "parts": ["mouth.01", "mouth.02", "mouth.03"],
+      "labels": { "mouth.01": "Soft smile", "mouth.02": "Open smile", "mouth.03": "Full lips" }
+    },
+    "hair": {
+      "genomeSlot": "hairStyleFamily",
+      "tint": "hair",
+      "parts": ["hair.straight.01", "hair.wavy.01", "hair.coily.01", "hair.braids.01"],
+      "labels": { "hair.straight.01": "Straight · side-swept", "hair.wavy.01": "Wavy · quiff", "hair.coily.01": "Coily · rounded", "hair.braids.01": "Braids · cornrows" },
+      "families": { "hair.straight.01": "hairfam.straight", "hair.wavy.01": "hairfam.wavy", "hair.coily.01": "hairfam.coily", "hair.braids.01": "hairfam.coily" }
+    }
+  },
+  "palettes": {
+    "skin": ["#F7C9AC", "#F5B598", "#E8A37D", "#CE8560", "#B06344", "#9E4A38", "#7C3A26", "#5C2B1C"],
+    "hair": ["#241A2E", "#3B2135", "#46203C", "#6E3A56", "#5B3A24", "#8A4A2B", "#B4652F", "#D9A441", "#7A1F2B", "#334FA8"],
+    "iris": ["#4A2E1D", "#6B3F22", "#2E4A32", "#6B7A2E", "#33518F", "#7A5CC4", "#3F7F86", "#8A8F98"],
+    "tee": ["#5B79B8", "#7B6FC9", "#4E9E7B", "#C25B5B", "#8A6FA8"]
+  }
+}

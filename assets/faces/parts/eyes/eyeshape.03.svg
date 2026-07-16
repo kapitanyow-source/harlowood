@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="es03-sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9C7E6"/>
+      <stop offset="0.45" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="es03-iris" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0.2" style="stop-color:var(--iris-light,#9B7FE0)"/>
+      <stop offset="0.65" style="stop-color:var(--iris,#7A5CC4)"/>
+      <stop offset="1" style="stop-color:var(--iris-dark,#3F2B77)"/>
+    </radialGradient>
+    <clipPath id="es03-clip"><path d="M318 464 C 334 430 444 426 464 468 C 450 500 340 504 318 464 Z"/></clipPath>
+  </defs>
+  <g id="es03-L">
+    <path d="M318 464 C 334 430 444 426 464 468 C 450 500 340 504 318 464 Z" fill="url(#es03-sclera)"/>
+    <g clip-path="url(#es03-clip)">
+      <circle cx="394" cy="468" r="37" fill="url(#es03-iris)"/>
+      <circle cx="394" cy="468" r="35" fill="none" style="stroke:var(--iris-dark,#3F2B77)" stroke-width="4" opacity="0.55"/>
+      <circle cx="394" cy="470" r="13" fill="#241531" opacity="0.9"/>
+      <ellipse cx="378" cy="453" rx="12" ry="8" transform="rotate(-16 378 453)" fill="#FFFFFF" opacity="0.95"/>
+      <circle cx="410" cy="485" r="4.5" fill="#FFFFFF" opacity="0.75"/>
+    </g>
+    <path d="M314 462 C 336 424 448 420 468 464" fill="none" stroke="#3B2135" stroke-width="13" stroke-linecap="round"/>
+    <path d="M356 512 C 378 522 412 522 432 512" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <use href="#es03-L" transform="matrix(-1,0,0,1,1000,0)"/>
+</svg>

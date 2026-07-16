@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Harlowood · Face Kit Preview</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background:#E9E9F2; color:#3A3550; display:flex; min-height:100vh; }
+  #stageWrap { flex:1; display:flex; align-items:center; justify-content:center; padding:24px; }
+  #stage { width:min(70vh,560px); height:min(70vh,560px); background:radial-gradient(circle at 50% 35%, #F4F4FA, #DEDEEC); border-radius:24px; box-shadow:0 12px 40px rgba(58,53,80,.18); }
+  #panel { width:340px; background:#FFFFFF; padding:20px; box-shadow:-6px 0 24px rgba(58,53,80,.08); overflow-y:auto; }
+  h1 { font-size:17px; margin:0 0 4px; } .sub { font-size:12px; color:#8B87A3; margin:0 0 16px; }
+  .slotRow { display:flex; align-items:center; justify-content:space-between; margin:6px 0; }
+  .slotRow b { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:#6C6788; width:64px; }
+  .slotRow span { flex:1; text-align:center; font-size:13px; }
+  button { border:0; background:#EFEDF7; border-radius:8px; padding:6px 10px; cursor:pointer; font-size:13px; color:#3A3550; }
+  button:hover { background:#E0DCF0; }
+  .swatches { display:flex; flex-wrap:wrap; gap:6px; margin:4px 0 12px; }
+  .sw { width:26px; height:26px; border-radius:50%; cursor:pointer; border:2px solid transparent; }
+  .sw.on { border-color:#3A3550; }
+  .lab { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:#6C6788; margin-top:12px; }
+  .big { width:100%; margin-top:8px; padding:10px; background:#6E5AE0; color:#fff; font-weight:600; border-radius:10px; }
+  .big.alt { background:#EFEDF7; color:#3A3550; }
+  #genome { font-size:10px; background:#F6F5FB; border-radius:8px; padding:8px; white-space:pre-wrap; word-break:break-all; }
+  #err { display:none; padding:24px; max-width:520px; margin:auto; background:#fff; border-radius:16px; }
+  code { background:#F0EEF8; padding:2px 5px; border-radius:4px; }
+</style>
+</head>
+<body>
+<div id="stageWrap"><svg id="stage" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div id="panel">
+  <h1>Face Kit Preview <span style="font-weight:400;color:#8B87A3">· child age · v0</span></h1>
+  <p class="sub">Parts composite on a shared 1000×1000 stage. Colours are tint variables — geometry never bakes in identity.</p>
+  <div id="slots"></div>
+  <div class="lab">Skin tone (continuous)</div><div class="swatches" id="skinSw"></div>
+  <div class="lab">Hair colour</div><div class="swatches" id="hairSw"></div>
+  <div class="lab">Eye colour</div><div class="swatches" id="irisSw"></div>
+  <div class="lab">Top</div><div class="swatches" id="teeSw"></div>
+  <button class="big alt" id="rand">🎲 Randomise</button>
+  <button class="big alt" id="saveA">Save as Parent A</button>
+  <button class="big alt" id="saveB">Save as Parent B</button>
+  <button class="big" id="conceive">👶 Conceive heir (diploid + 10% mutation)</button>
+  <div class="lab">Genome (expressed)</div>
+  <div id="genome"></div>
+</div>
+<div id="err"><h1>Couldn't load parts</h1><p>This harness fetches SVG parts, so it needs a local server. From the repo root run:</p><p><code>python3 -m http.server 8000</code></p><p>then open <code>http://localhost:8000/tools/face-preview.html</code></p></div>
+<script>
+const ROOT = '../assets/faces/';
+let manifest, svgCache = {}, state, parents = {A:null, B:null};
+
+// ---------- colour helpers ----------
+function hexToHsl(hex){ const n=parseInt(hex.slice(1),16), r=(n>>16&255)/255, g=(n>>8&255)/255, b=(n&255)/255;
+  const mx=Math.max(r,g,b), mn=Math.min(r,g,b); let h=0,s=0,l=(mx+mn)/2;
+  if(mx!==mn){ const d=mx-mn; s=l>0.5?d/(2-mx-mn):d/(mx+mn);
+    h = mx===r ? (g-b)/d+(g<b?6:0) : mx===g ? (b-r)/d+2 : (r-g)/d+4; h/=6; }
+  return [h*360,s*100,l*100]; }
+function hslToHex(h,s,l){ s/=100;l/=100; const k=n=>(n+h/30)%12, a=s*Math.min(l,1-l),
+  f=n=>l-a*Math.max(-1,Math.min(k(n)-3,Math.min(9-k(n),1)));
+  return '#'+[f(0),f(8),f(4)].map(v=>Math.round(v*255).toString(16).padStart(2,'0')).join('').toUpperCase(); }
+function shade(hex,dl,ds=0){ const [h,s,l]=hexToHsl(hex); return hslToHex(h, Math.max(0,Math.min(100,s+ds)), Math.max(0,Math.min(100,l+dl))); }
+function mix(a,b,t){ const pa=parseInt(a.slice(1),16), pb=parseInt(b.slice(1),16);
+  const c=[16,8,0].map(sh=>Math.round(((pa>>sh&255)*(1-t))+((pb>>sh&255)*t)));
+  return '#'+c.map(v=>v.toString(16).padStart(2,'0')).join('').toUpperCase(); }
+
+function applyTints(){
+  const st = document.getElementById('stage').style, c = state.colors;
+  st.setProperty('--skin', c.skin);
+  st.setProperty('--skin-light', shade(c.skin, 10, -4));
+  st.setProperty('--skin-dark', shade(c.skin, -13, 4));
+  st.setProperty('--skin-deep', shade(c.skin, -24, 6));
+  st.setProperty('--blush', mix(shade(c.skin,-8,10), '#E5543F', 0.45));
+  st.setProperty('--hair', c.hair);
+  st.setProperty('--hair-light', shade(c.hair, 15, -2));
+  st.setProperty('--hair-dark', shade(c.hair, -13, 2));
+  st.setProperty('--brow', shade(c.hair, -12, 2));
+  st.setProperty('--iris', c.iris);
+  st.setProperty('--iris-light', shade(c.iris, 16, 0));
+  st.setProperty('--iris-dark', shade(c.iris, -20, 4));
+  const lip = mix(c.skin, '#C2402F', 0.55);
+  st.setProperty('--lip', lip);
+  st.setProperty('--lip-dark', shade(lip, -14, 4));
+  st.setProperty('--lip-light', shade(lip, 12, -2));
+  st.setProperty('--tee', c.tee);
+  st.setProperty('--tee-dark', shade(c.tee, -14, 2));
+}
+
+// ---------- rendering ----------
+async function getSvg(slot, id){
+  const key = slot+'/'+id;
+  if(!svgCache[key]){
+    const res = await fetch(ROOT+'parts/'+slot+'/'+id+'.svg');
+    if(!res.ok) throw new Error('missing '+key);
+    const text = await res.text();
+    svgCache[key] = text.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+  }
+  return svgCache[key];
+}
+async function render(){
+  const stage = document.getElementById('stage');
+  let out = '';
+  for(const slot of manifest.zOrder){
+    const id = state.parts[slot];
+    out += '<g data-slot="'+slot+'">'+ await getSvg(slot, id) +'</g>';
+  }
+  stage.innerHTML = out;
+  applyTints();
+  document.getElementById('genome').textContent = JSON.stringify(
+    { face: {...state.parts, skin: state.colors.skin, hairColour: state.colors.hair, eyeColour: state.colors.iris} }, null, 1);
+  buildSlotRows();
+}
+
+// ---------- UI ----------
+function buildSlotRows(){
+  const box = document.getElementById('slots'); box.innerHTML='';
+  for(const slot of manifest.zOrder){
+    const s = manifest.slots[slot];
+    if(s.parts.length < 2) continue;
+    const row = document.createElement('div'); row.className='slotRow';
+    const label = (s.labels && s.labels[state.parts[slot]]) || state.parts[slot];
+    row.innerHTML = '<b>'+slot+'</b><button>◀</button><span>'+label+'</span><button>▶</button>';
+    const [prev, next] = row.querySelectorAll('button');
+    prev.onclick = ()=>cycle(slot,-1); next.onclick = ()=>cycle(slot,1);
+    box.appendChild(row);
+  }
+}
+function cycle(slot, d){
+  const parts = manifest.slots[slot].parts;
+  const i = (parts.indexOf(state.parts[slot]) + d + parts.length) % parts.length;
+  state.parts[slot] = parts[i]; render();
+}
+function buildSwatches(elId, list, key){
+  const box = document.getElementById(elId); box.innerHTML='';
+  list.forEach(hex=>{
+    const d = document.createElement('div'); d.className='sw'+(state.colors[key]===hex?' on':''); d.style.background=hex;
+    d.onclick = ()=>{ state.colors[key]=hex; buildSwatches(elId,list,key); applyTints(); };
+    box.appendChild(d);
+  });
+}
+function allSwatches(){
+  buildSwatches('skinSw', manifest.palettes.skin, 'skin');
+  buildSwatches('hairSw', manifest.palettes.hair, 'hair');
+  buildSwatches('irisSw', manifest.palettes.iris, 'iris');
+  buildSwatches('teeSw', manifest.palettes.tee, 'tee');
+}
+const rnd = a => a[Math.floor(Math.random()*a.length)];
+function randomState(){
+  const parts = {}; for(const slot of manifest.zOrder) parts[slot] = rnd(manifest.slots[slot].parts);
+  return { parts, colors: { skin:rnd(manifest.palettes.skin), hair:rnd(manifest.palettes.hair), iris:rnd(manifest.palettes.iris), tee:rnd(manifest.palettes.tee) } };
+}
+
+// ---------- conceive (C2-lite: diploid draw + mutation; flat dominance) ----------
+function toGenome(s){ // preview states are phenotypes; treat as homozygous {e,c} pairs
+  const g = {};
+  for(const slot of manifest.zOrder){ if(manifest.slots[slot].parts.length>1) g[slot]={e:s.parts[slot], c:s.parts[slot]}; }
+  g.hairColour={e:s.colors.hair,c:s.colors.hair}; g.eyeColour={e:s.colors.iris,c:s.colors.iris};
+  g.skin=s.colors.skin; return g;
+}
+function conceive(gA, gB){
+  const child = { parts:{}, colors:{ tee: rnd(manifest.palettes.tee) } };
+  const draw = pair => Math.random()<0.5 ? pair.e : pair.c;
+  for(const slot of manifest.zOrder){
+    const s = manifest.slots[slot]; if(s.parts.length<2){ child.parts[slot]=s.parts[0]; continue; }
+    let a = draw(gA[slot]), b = draw(gB[slot]);
+    if(Math.random()<0.10) (Math.random()<0.5) ? a=rnd(s.parts) : b=rnd(s.parts);
+    child.parts[slot] = Math.random()<0.5 ? a : b; // flat weights in preview
+  }
+  let hc = [draw(gA.hairColour), draw(gB.hairColour)]; if(Math.random()<0.10) hc[0]=rnd(manifest.palettes.hair);
+  child.colors.hair = rnd(hc);
+  let ec = [draw(gA.eyeColour), draw(gB.eyeColour)]; if(Math.random()<0.10) ec[0]=rnd(manifest.palettes.iris);
+  child.colors.iris = rnd(ec);
+  child.colors.skin = mix(gA.skin, gB.skin, 0.5 + (Math.random()*0.12-0.06)); // midpoint ± variance
+  return child;
+}
+
+// ---------- boot ----------
+(async function(){
+  try {
+    manifest = await (await fetch(ROOT+'parts.json')).json();
+    state = randomState();
+    allSwatches(); await render();
+    document.getElementById('rand').onclick = async ()=>{ state = randomState(); allSwatches(); await render(); };
+    document.getElementById('saveA').onclick = ()=>{ parents.A = JSON.parse(JSON.stringify(state)); };
+    document.getElementById('saveB').onclick = ()=>{ parents.B = JSON.parse(JSON.stringify(state)); };
+    document.getElementById('conceive').onclick = async ()=>{
+      if(!parents.A || !parents.B){ alert('Save a Parent A and a Parent B first.'); return; }
+      state = conceive(toGenome(parents.A), toGenome(parents.B));
+      allSwatches(); await render();
+    };
+  } catch(e){
+    document.getElementById('stageWrap').style.display='none';
+    document.getElementById('panel').style.display='none';
+    document.getElementById('err').style.display='block';
+    console.error(e);
+  }
+})();
+</script>
+</body>
+</html>
