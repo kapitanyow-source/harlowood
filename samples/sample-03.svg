@@ -50,22 +50,24 @@
       <stop offset="0.45" stop-color="#FFFFFF"/>
     </linearGradient>
     <radialGradient id="es03-iris" cx="0.5" cy="0.42" r="0.6">
-      <stop offset="0.2" style="stop-color:var(--iris-light,#9B7FE0)"/>
-      <stop offset="0.65" style="stop-color:var(--iris,#7A5CC4)"/>
-      <stop offset="1" style="stop-color:var(--iris-dark,#3F2B77)"/>
+      <stop offset="0.15" style="stop-color:var(--iris-light,#9B7FE0)"/>
+      <stop offset="0.6" style="stop-color:var(--iris,#7A5CC4)"/>
+      <stop offset="0.95" style="stop-color:var(--iris-dark,#3F2B77)"/>
     </radialGradient>
     <clipPath id="es03-clip"><path d="M318 464 C 334 430 444 426 464 468 C 450 500 340 504 318 464 Z"/></clipPath>
   </defs>
   <g id="es03-L">
     <path d="M318 464 C 334 430 444 426 464 468 C 450 500 340 504 318 464 Z" fill="url(#es03-sclera)"/>
     <g clip-path="url(#es03-clip)">
-      <circle cx="394" cy="468" r="37" fill="url(#es03-iris)"/>
-      <circle cx="394" cy="468" r="35" fill="none" style="stroke:var(--iris-dark,#3F2B77)" stroke-width="4" opacity="0.55"/>
-      <circle cx="394" cy="470" r="13" fill="#241531" opacity="0.9"/>
-      <ellipse cx="378" cy="453" rx="12" ry="8" transform="rotate(-16 378 453)" fill="#FFFFFF" opacity="0.95"/>
-      <circle cx="410" cy="485" r="4.5" fill="#FFFFFF" opacity="0.75"/>
+      <circle cx="394" cy="470" r="42" fill="url(#es03-iris)"/>
+      <circle cx="394" cy="470" r="40" fill="none" style="stroke:var(--iris-dark,#3F2B77)" stroke-width="4" opacity="0.5"/>
+      <circle cx="394" cy="472" r="14" fill="#1E1428" opacity="0.92"/>
+      <ellipse cx="394" cy="440" rx="54" ry="19" fill="#2A1B33" opacity="0.32"/>
+      <ellipse cx="376" cy="453" rx="13" ry="8" transform="rotate(-16 376 453)" fill="#FFFFFF" opacity="0.95"/>
+      <circle cx="411" cy="488" r="5" fill="#FFFFFF" opacity="0.8"/>
     </g>
-    <path d="M314 462 C 336 424 448 420 468 464" fill="none" stroke="#3B2135" stroke-width="13" stroke-linecap="round"/>
+    <!-- smooth monolid lash crescent -->
+    <path d="M316 462 C 330 420 450 416 468 464 C 454 438 346 438 316 462 Z" fill="#33202F"/>
     <path d="M356 512 C 378 522 412 522 432 512" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
   </g>
   <use href="#es03-L" transform="matrix(-1,0,0,1,1000,0)"/>
@@ -88,9 +90,16 @@
   <circle cx="444" cy="660" r="4" style="fill:var(--lip-dark,#9E3A34)" opacity="0.6"/>
   <circle cx="556" cy="660" r="4" style="fill:var(--lip-dark,#9E3A34)" opacity="0.6"/>
 </g><g data-slot="hair">
-  <!-- straight, side-swept -->
-  <path d="M276 470 C 246 300 300 128 500 118 C 700 128 754 300 724 470 C 712 402 700 352 664 314 C 596 356 560 300 520 258 C 470 320 380 350 336 312 C 302 350 290 402 276 470 Z" style="fill:var(--hair,#6E3A56)"/>
-  <path d="M336 312 C 420 356 560 350 664 314 C 640 262 600 234 545 228 C 470 240 386 266 336 312 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.35"/>
-  <path d="M360 222 C 430 190 522 186 592 206" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="12" stroke-linecap="round" opacity="0.7"/>
-  <path d="M332 298 C 380 266 440 248 482 244" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+  <!-- straight side-swept · v2: solid fringe chunks, no translucent band -->
+  <path d="M280 456 C 252 300 302 132 500 122 C 698 132 748 300 720 456 C 708 396 698 348 664 312 C 560 350 420 352 336 310 C 302 346 290 398 280 456 Z" style="fill:var(--hair,#6E3A56)"/>
+  <!-- solid sweep fringe -->
+  <path d="M336 310 C 430 354 560 350 664 312 C 640 268 596 242 540 238 C 470 246 392 272 336 310 Z" style="fill:var(--hair,#6E3A56)"/>
+  <!-- fringe lower-edge shading -->
+  <path d="M348 316 C 440 352 560 348 656 314 C 560 342 440 344 348 316 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.4"/>
+  <!-- sweep tip strands -->
+  <path d="M600 300 C 630 286 652 294 664 312 C 644 318 618 314 600 300 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M470 330 C 500 318 530 318 552 328 C 528 340 492 342 470 330 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.22"/>
+  <!-- filled swoosh highlight -->
+  <path d="M348 240 C 420 196 544 188 616 216 C 548 204 432 214 348 240 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.6"/>
+  <path d="M300 340 C 316 296 344 262 384 242 C 336 258 304 296 290 342 C 293 341 297 341 300 340 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.4"/>
 </g></svg>

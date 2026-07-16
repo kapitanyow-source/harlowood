@@ -5,24 +5,26 @@
       <stop offset="0.45" stop-color="#FFFFFF"/>
     </linearGradient>
     <radialGradient id="es02-iris" cx="0.5" cy="0.42" r="0.6">
-      <stop offset="0.2" style="stop-color:var(--iris-light,#9B7FE0)"/>
-      <stop offset="0.65" style="stop-color:var(--iris,#7A5CC4)"/>
-      <stop offset="1" style="stop-color:var(--iris-dark,#3F2B77)"/>
+      <stop offset="0.15" style="stop-color:var(--iris-light,#9B7FE0)"/>
+      <stop offset="0.6" style="stop-color:var(--iris,#7A5CC4)"/>
+      <stop offset="0.95" style="stop-color:var(--iris-dark,#3F2B77)"/>
     </radialGradient>
     <clipPath id="es02-clip"><path d="M314 470 C 338 424 448 426 464 472 C 444 512 338 510 314 470 Z"/></clipPath>
   </defs>
   <g id="es02-L">
     <path d="M314 470 C 338 424 448 426 464 472 C 444 512 338 510 314 470 Z" fill="url(#es02-sclera)"/>
     <g clip-path="url(#es02-clip)">
-      <circle cx="392" cy="472" r="39" fill="url(#es02-iris)"/>
-      <circle cx="392" cy="472" r="37" fill="none" style="stroke:var(--iris-dark,#3F2B77)" stroke-width="4" opacity="0.55"/>
-      <circle cx="392" cy="474" r="13" fill="#241531" opacity="0.9"/>
-      <ellipse cx="375" cy="456" rx="13" ry="9" transform="rotate(-18 375 456)" fill="#FFFFFF" opacity="0.95"/>
-      <circle cx="409" cy="491" r="4.5" fill="#FFFFFF" opacity="0.75"/>
+      <circle cx="392" cy="474" r="44" fill="url(#es02-iris)"/>
+      <circle cx="392" cy="474" r="42" fill="none" style="stroke:var(--iris-dark,#3F2B77)" stroke-width="4" opacity="0.5"/>
+      <circle cx="392" cy="476" r="15" fill="#1E1428" opacity="0.92"/>
+      <ellipse cx="392" cy="442" rx="56" ry="20" fill="#2A1B33" opacity="0.32"/>
+      <ellipse cx="373" cy="456" rx="14" ry="9" transform="rotate(-20 373 456)" fill="#FFFFFF" opacity="0.95"/>
+      <circle cx="411" cy="494" r="5" fill="#FFFFFF" opacity="0.8"/>
     </g>
-    <path d="M312 468 C 342 418 446 422 466 468" fill="none" stroke="#3B2135" stroke-width="12" stroke-linecap="round"/>
-    <path d="M458 446 L 480 434" fill="none" stroke="#3B2135" stroke-width="10" stroke-linecap="round"/>
-    <path d="M320 444 C 350 408 434 410 458 444" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+    <!-- lash lid crescent with outer flick -->
+    <path d="M312 470 C 328 422 444 418 466 468 C 452 440 348 438 312 470 Z" fill="#33202F"/>
+    <path d="M466 468 C 478 456 486 446 490 436 C 478 440 468 450 462 460 Z" fill="#33202F"/>
+    <path d="M322 442 C 350 408 434 410 458 442" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
     <path d="M354 518 C 376 528 410 528 430 519" fill="none" style="stroke:var(--skin-dark,#E39473)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
   </g>
   <use href="#es02-L" transform="matrix(-1,0,0,1,1000,0)"/>

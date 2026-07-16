@@ -1,7 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <!-- straight, side-swept -->
-  <path d="M276 470 C 246 300 300 128 500 118 C 700 128 754 300 724 470 C 712 402 700 352 664 314 C 596 356 560 300 520 258 C 470 320 380 350 336 312 C 302 350 290 402 276 470 Z" style="fill:var(--hair,#6E3A56)"/>
-  <path d="M336 312 C 420 356 560 350 664 314 C 640 262 600 234 545 228 C 470 240 386 266 336 312 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.35"/>
-  <path d="M360 222 C 430 190 522 186 592 206" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="12" stroke-linecap="round" opacity="0.7"/>
-  <path d="M332 298 C 380 266 440 248 482 244" fill="none" style="stroke:var(--hair-light,#9A5E80)" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+  <!-- straight side-swept · v2: solid fringe chunks, no translucent band -->
+  <path d="M280 456 C 252 300 302 132 500 122 C 698 132 748 300 720 456 C 708 396 698 348 664 312 C 560 350 420 352 336 310 C 302 346 290 398 280 456 Z" style="fill:var(--hair,#6E3A56)"/>
+  <!-- solid sweep fringe -->
+  <path d="M336 310 C 430 354 560 350 664 312 C 640 268 596 242 540 238 C 470 246 392 272 336 310 Z" style="fill:var(--hair,#6E3A56)"/>
+  <!-- fringe lower-edge shading -->
+  <path d="M348 316 C 440 352 560 348 656 314 C 560 342 440 344 348 316 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.4"/>
+  <!-- sweep tip strands -->
+  <path d="M600 300 C 630 286 652 294 664 312 C 644 318 618 314 600 300 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.3"/>
+  <path d="M470 330 C 500 318 530 318 552 328 C 528 340 492 342 470 330 Z" style="fill:var(--hair-dark,#46203C)" opacity="0.22"/>
+  <!-- filled swoosh highlight -->
+  <path d="M348 240 C 420 196 544 188 616 216 C 548 204 432 214 348 240 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.6"/>
+  <path d="M300 340 C 316 296 344 262 384 242 C 336 258 304 296 290 342 C 293 341 297 341 300 340 Z" style="fill:var(--hair-light,#9A5E80)" opacity="0.4"/>
 </svg>
